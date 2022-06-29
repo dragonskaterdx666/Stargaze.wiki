@@ -1,7 +1,7 @@
 # **Level I** – Synching radio frequencies
 In this puzzle, players will have to tune their radio frequencies in order to establish communication, thus unlocking the voice chat feature.
 
-**# Level II** – Magnet Maze
+# **Level II** – Magnet Maze
 Players will be in different rooms, on different sides of the same wall. The navigator will be faced with a maze on the wall with a key in it. The engineer will have to follow the instructions the navigator provides in order to guide the key out using a magnet. This key will allow the navigator to open a locker containing an access code to activate a terminal that allows the engineer to move on to a different room. 
 
 **# Level III** – Turn on the power
