@@ -4,11 +4,11 @@ In this puzzle, players will have to tune their radio frequencies in order to es
 # **Level II** – Magnet Maze
 Players will be in different rooms, on different sides of the same wall. The navigator will be faced with a maze on the wall with a key in it. The engineer will have to follow the instructions the navigator provides in order to guide the key out using a magnet. This key will allow the navigator to open a locker containing an access code to activate a terminal that allows the engineer to move on to a different room. 
 
-**# Level III** – Turn on the power
+# **Level III** – Turn on the power
 The engineer is now in the electrical maintenance room and needs to fix the power supply to some of the doors on the ship, including the one in the room the navigator is currently in. In order to aid them, the navigator will have a book (found in the locker previously opened) containing instructions on how
 to do so. Unfortunately, the engineer realizes that some of the doors were permanently damaged upon collision, but they managed to fix the doors both players need to progress at this time. 
 
-**# Level IV** – Door Labyrinth
+# **Level IV** – Door Labyrinth
 The navigator then moves on to the security room while the engineer finds himself stuck in a corridor where they can’t open any of the doors. The navigator needs to explore the security room in order to find something that allows them to help the engineer continue moving through the ship.
 
 # **Level V** – Gravity control
